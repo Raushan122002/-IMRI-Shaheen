@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Logs
+*.log
+npm-debug.log*
+preview.log
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
+
+# Vite cache
+.vite/
